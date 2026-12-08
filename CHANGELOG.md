@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Oturum notları dosyası (PROGRESS.md) eklendi; siteye dahil değildir.
 - Ana sayfaya, rehberin yapay zekâ yardımıyla yazıldığı notu geri eklendi (yeni tasarımda düşmüştü).
 - Dört şema eklendi: Git akışı, izin modları, secret'ın yeri ve bir şey bozulunca izlenecek adımlar.
 - Koyu mod artık sayfalar arasında korunuyor. Sayfa altındaki tema yazısı kaldırıldı; tema ve yazı tipi bilgisi README'ye taşındı.
