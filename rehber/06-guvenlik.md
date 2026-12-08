@@ -134,8 +134,8 @@ Anahtar iptal edildiyse bu adım her zaman gerekmeyebilir. Karar vermeden önce 
 
 ## Otomatik korumalar
 
-- **Push protection:** GitHub, [bilinen secret türlerini](https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection) public repolara push ederken engellemeye çalışır. Kullanıcılar için varsayılan olarak açıktır, ama her secret'ı yakalayamaz.
-- **Dependabot uyarıları:** Kullandığın kütüphanelerde bilinen güvenlik açığı varsa [uyarı](https://docs.github.com/en/code-security/dependabot/dependabot-alerts/about-dependabot-alerts) verir. **Bağımlılık (dependency)**, projenin çalışmak için ihtiyaç duyduğu dış paket demektir.
+- **Push protection:** GitHub, [bilinen secret türlerini](https://docs.github.com/en/code-security/concepts/secret-security/push-protection) public repolara push ederken engellemeye çalışır. Kullanıcılar için varsayılan olarak açıktır, ama her secret'ı yakalayamaz.
+- **Dependabot uyarıları:** Kullandığın kütüphanelerde bilinen güvenlik açığı varsa [uyarı](https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-alerts) verir. **Bağımlılık (dependency)**, projenin çalışmak için ihtiyaç duyduğu dış paket demektir. Bu uyarılar her repoda kendiliğinden açık olmayabilir, reponun güvenlik ayarlarından açık olduğunu kontrol et.
 
 Bu araçlar yardımcıdır, kontrolün yerini almaz.
 

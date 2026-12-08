@@ -47,7 +47,7 @@ Sırayla okumanı öneririz. Acelen varsa en azından 2, 3, 6 ve 7. bölümleri 
 
 ## Güncellik
 
-Ürün bilgileri **2 Kasım 2026** tarihinde resmî dokümanlarla karşılaştırıldı. Claude Code hızlı değişiyor. Fark görürsen resmî doküman esastır. Fiyat vermiyoruz, güncel bilgi için [claude.com/pricing](https://claude.com/pricing).
+Ürün bilgileri **8 Aralık 2026** tarihinde resmî dokümanlarla karşılaştırıldı. Claude Code hızlı değişiyor. Fark görürsen resmî doküman esastır. Fiyat vermiyoruz, güncel bilgi için [claude.com/pricing](https://claude.com/pricing).
 
 Resmî kaynaklar:
 
@@ -78,7 +78,7 @@ A beginner's guide to Claude Code, written in simple Turkish for people who are 
 
 It has 12 short chapters: what Claude Code is, installation, a first small website, writing good requests, Git and GitHub, security (`.env`, secrets, leaks), permission modes and risky commands, `CLAUDE.md`, session continuity, recovering when things break, common mistakes and a glossary.
 
-Product facts were compared with the official documentation on 2 November 2026 and may have changed since then. AI can be wrong, so review before publishing and get expert help for production, security, legal or medical-critical work. It is a companion to the [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit).
+Product facts were compared with the official documentation on 8 December 2026 and may have changed since then. AI can be wrong, so review before publishing and get expert help for production, security, legal or medical-critical work. It is a companion to the [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit).
 
 Licence: the guide text is licensed under [CC BY 4.0](https://github.com/berkantshn/claude-code-baslangic-rehberi/blob/main/LICENSE). Attribution: FALCREB.
 

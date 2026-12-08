@@ -26,7 +26,7 @@ Anthropic'in kendi uyarısı nettir: auto mod onay ekranlarını azaltır ama **
 claude --permission-mode manual
 ```
 
-Oturum içinde `Shift + Tab` ile mod değiştirebilirsin. Auto'dan başlayınca sıra şöyledir: Manual → Accept edits → Plan → tekrar Auto. Etkin modu durum çubuğundan kontrol et.
+Oturum içinde `Shift + Tab` ile mod değiştirebilirsin. Windows'ta bu tuş çalışmazsa `Alt + M` dene. Auto'dan başlayınca sıra şöyledir: Manual → Accept edits → Plan → tekrar Auto. Etkin modu durum çubuğundan kontrol et.
 
 Bu bilgisayardaki terminal oturumlarının hep Manual başlaması için `~/.claude/settings.json` dosyasına şunu ekleyebilirsin:
 
@@ -70,7 +70,7 @@ Bunları görünce dur ve neden gerektiğini sor:
 | `curl ... \| bash`, `irm ... \| iex` | İnternetten kod indirip çalıştırır | Kaynağa tam güven gerekir |
 | `npm install`, `pnpm add`, `pip install` | Dış paket kurar | Adı doğru mu, gerçekten gerekli mi? |
 | `DROP TABLE`, `DELETE FROM` | Veritabanı kaydı siler | Yedek yoksa geri gelmez |
-| `--dangerously-skip-permissions` | Tüm onayları kapatır | Sadece yalıtılmış ortamda |
+| `--dangerously-skip-permissions` | Onayların neredeyse tamamını kapatır | Sadece yalıtılmış ortamda |
 
 Liste tam değildir. Tanımadığın her komutu sorabilirsin.
 

@@ -34,7 +34,11 @@ Hata mesajı varsa **tam metnini** yapıştır. İçinde secret olup olmadığı
 - **Restore conversation:** Yalnızca konuşma geri döner.
 - **Restore code:** Yalnızca kod geri döner.
 
-**Sınırları var:** `/rewind` esas olarak Claude'un dosya düzenleme araçlarıyla yaptığı değişiklikleri izler. Yalnızca bir komutun değiştirdiği dosyalar, senin elle yaptığın değişiklikler ve bazı **subagent** (Claude'un iş devrettiği yardımcı ajan) düzenlemeleri geri gelmeyebilir. Resmî doküman da bunun Git'in yerini tutmadığını belirtir. Ayrıntı: [Checkpointing](https://code.claude.com/docs/en/checkpointing).
+**Sınırları var:** `/rewind` esas olarak Claude'un dosya düzenleme araçlarıyla yaptığı değişiklikleri izler. Yalnızca bir komutun değiştirdiği dosyalar ve bazı **subagent** (Claude'un iş devrettiği yardımcı ajan) düzenlemeleri geri gelmeyebilir.
+
+**Elle yaptığın değişikliklere dikkat:** Claude'un hiç düzenlemediği dosyalar olduğu gibi kalır. Ama Claude'un da düzenlediği bir dosyada, seçtiğin noktadan sonra elle yaptığın değişiklikler kod geri yüklenirken silinebilir. Geri almadan önce o dosyayı commit et veya kopyasını al.
+
+Resmî doküman da bunun Git'in yerini tutmadığını belirtir. Ayrıntı: [Checkpointing](https://code.claude.com/docs/en/checkpointing).
 
 ### Henüz commit etmedin
 
@@ -45,6 +49,12 @@ git restore index.html
 ```
 
 **Dikkat:** O dosyadaki kaydedilmemiş değişiklikler kaybolur. Emin değilsen önce kopyasını al.
+
+Dosyayı daha önce `git add` ile commit'e hazırladıysan bu komut son commit'e değil, hazırladığın hale döner. O durumda son commit'teki hale dönmek için:
+
+```bash
+git restore --source=HEAD --staged --worktree index.html
+```
 
 ### Commit ettin
 
@@ -59,7 +69,7 @@ git revert abc1234
 
 ### PR'ı merge ettin
 
-GitHub'daki PR sayfasında **Revert** düğmesi vardır. Bu, değişikliği geri alan yeni bir PR açar. Ayrıntı: [PR geri alma](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/reverting-a-pull-request).
+GitHub'daki PR sayfasında **Revert** düğmesi vardır. Bu, değişikliği geri alan yeni bir PR açar. Ayrıntı: [PR geri alma](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/reverting-a-pull-request).
 
 ### Kayıp commit arıyorsun
 

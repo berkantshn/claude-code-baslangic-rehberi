@@ -53,7 +53,7 @@ Bana sade anlat. Kullandığın terimleri kısaca açıkla.
 
 Claude bir plan sunar ve nasıl ilerleyeceğini sorar. Seçenekler şuna benzer:
 
-- **Yes, and use auto mode:** Onayla, Claude rutin onay sormadan ilerlesin.
+- **Yes, and use auto mode:** Onayla, Claude rutin onay sormadan ilerlesin. Auto mod senin oturumunda kullanılamıyorsa bu seçenek **Yes, auto-accept edits** olarak görünür.
 - **Yes, manually approve edits:** Onayla, her düzenlemeyi tek tek onayla.
 - **No, keep planning:** Planda kal ve neyi değiştirmek istediğini söyle.
 
