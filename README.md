@@ -29,7 +29,14 @@ Rehberi, projelerini bu yöntemle geliştiren bir elektrik mühendisi hazırlad�
 | 11 | [Sık yapılan hatalar](rehber/11-sik-yapilan-hatalar.md) | 20 hata ve çözümü |
 | 12 | [Terimler sözlüğü](rehber/12-terimler-sozlugu.md) | Rehberdeki terimler |
 
-Kısa bir sorun varsa önce [sık sorulan sorulara](rehber/sss.md) bak.
+### Ekler
+
+| Ek | Ne var |
+|---|---|
+| [Masaüstü uygulamasıyla başlamak](rehber/masaustu-uygulamasi.md) | Terminal kullanmadan ilk oturum |
+| [Komutlar ve kısayollar](rehber/komutlar-ve-kisayollar.md) | Tek sayfalık kopya kâğıdı |
+| [Hazır istek örnekleri](rehber/istek-ornekleri.md) | Kopyalayıp uyarlayabileceğin istekler |
+| [Sık sorulan sorular](rehber/sss.md) | Kısa cevaplar |
 
 Sırayla okumanı öneririz. Acelen varsa en azından 2, 3, 6 ve 7. bölümleri oku.
 
@@ -78,7 +85,7 @@ Rehber metni [Creative Commons Attribution 4.0 International (CC BY 4.0)](https:
 
 A beginner's guide to Claude Code, written in simple Turkish for people who are not developers, such as electricians, small business owners and students who want to build a real project. **This is an unofficial community guide. It is not affiliated with or endorsed by Anthropic.**
 
-It has 12 short chapters: what Claude Code is, installation, a first small website, writing good requests, Git and GitHub, security (`.env`, secrets, leaks), permission modes and risky commands, `CLAUDE.md`, session continuity, recovering when things break, common mistakes and a glossary, plus a short FAQ.
+It has 12 short chapters: what Claude Code is, installation, a first small website, writing good requests, Git and GitHub, security (`.env`, secrets, leaks), permission modes and risky commands, `CLAUDE.md`, session continuity, recovering when things break, common mistakes and a glossary, plus four extras: a desktop app quick start, a command cheat sheet, ready-made prompts and a short FAQ.
 
 Product facts were compared with the official documentation on 8 December 2026 and may have changed since then. AI can be wrong, so review before publishing and get expert help for production, security, legal or medical-critical work. It is a companion to the [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit).
 

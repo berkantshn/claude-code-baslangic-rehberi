@@ -117,8 +117,23 @@ defaults:
       title: 12. Terimler sözlüğü
       nav_order: 12
       description: "Claude Code, Git ve GitHub terimleri sözlüğü: rehberde geçen terimlerin sade açıklamaları."
+  - scope: { path: "rehber/masaustu-uygulamasi.md" }
+    values:
+      title: Masaüstü uygulamasıyla başlamak
+      nav_order: 13
+      description: "Terminal kullanmadan Claude Code: Claude masaüstü uygulamasının Code sekmesiyle kurulum ve ilk oturum, adım adım."
+  - scope: { path: "rehber/komutlar-ve-kisayollar.md" }
+    values:
+      title: Komutlar ve kısayollar
+      nav_order: 14
+      description: "Claude Code komutları ve klavye kısayolları: Türkçe açıklamalı tek sayfalık kopya kâğıdı, en çok kullanılan Git komutlarıyla."
+  - scope: { path: "rehber/istek-ornekleri.md" }
+    values:
+      title: Hazır istek örnekleri
+      nav_order: 15
+      description: "Claude Code için kopyalanabilir Türkçe istek (prompt) örnekleri: plan isteme, hata düzeltme, Git, güvenlik kontrolü ve geri alma."
   - scope: { path: "rehber/sss.md" }
     values:
       title: Sık sorulan sorular
-      nav_order: 13
+      nav_order: 16
       description: "Claude Code hakkında sık sorulan sorular: ücretsiz mi, Türkçe yazılır mı, terminal şart mı, Windows'ta çalışır mı, telefondan kullanılır mı?"

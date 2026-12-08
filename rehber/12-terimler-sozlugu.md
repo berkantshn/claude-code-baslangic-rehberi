@@ -82,6 +82,6 @@ Rehberde geçen terimlerin kısa tanımları, alfabetik sırayla.
 
 ---
 
-[← Önceki: Sık yapılan hatalar](11-sik-yapilan-hatalar.md) · [İçindekiler](../README.md) · [Sonraki: Sık sorulan sorular →](sss.md)
+[← Önceki: Sık yapılan hatalar](11-sik-yapilan-hatalar.md) · [İçindekiler](../README.md) · [Sonraki: Masaüstü uygulamasıyla başlamak →](masaustu-uygulamasi.md)
 
 **Made By FALCREB**
