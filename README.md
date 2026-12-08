@@ -60,7 +60,7 @@ Resmî kaynaklar:
 
 ## Tamamlayıcı proje
 
-[**Safe Vibe Coding Kit**](https://github.com/berkantshn/safe-vibe-coding-kit): Yazılımcı olmadan Claude Code ile proje geliştirenler için hazır kural seti ve iki komut (`/yukle`, `/devam`). Bu rehber nedenini ve nasılını anlatır, kit ise hazır kuralları verir. Kurmadan önce [8. bölümü](rehber/08-claude-md.md#hazır-kural-seti-safe-vibe-coding-kit) oku.
+[**Safe Vibe Coding Kit**](https://github.com/berkantshn/safe-vibe-coding-kit): Yazılımcı olmadan Claude Code ile proje geliştirenler için hazır kural seti, komutlar (`/yukle`, `/devam`), commit öncesi secret taraması ve tek komutluk kurulum. Bu rehber nedenini ve nasılını anlatır, kit ise hazır kuralları verir. Kurmadan önce [8. bölümü](rehber/08-claude-md.md#hazır-kural-seti-safe-vibe-coding-kit) oku.
 
 ## Katkı
 

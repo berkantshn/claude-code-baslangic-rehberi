@@ -90,17 +90,21 @@ Kullanımı: `/ozet son 3 commit`. `$ARGUMENTS` yerine komuttan sonra yazdığı
 
 ## Hazır kural seti: Safe Vibe Coding Kit
 
-Sıfırdan yazmak istemiyorsan [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit) reposuna bak. Bu rehberin tamamlayıcısıdır ve içinde şunlar var:
+Sıfırdan yazmak istemiyorsan [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit) reposuna bak. Bu rehberin tamamlayıcısıdır, ücretsiz ve açık kaynaktır. İçinde şunlar var:
 
 - Güvenlik, commit, branch + PR akışı ve onay gerektiren işlemler için genel `CLAUDE.md`
 - Projeyi GitHub'a yükleyen `/yukle` komutu
 - Nerede kaldığını salt okunur özetleyen `/devam` komutu
+- Commit'ten önce çalışan secret taraması ([6. bölüm](06-guvenlik.md))
+- Hepsini tek komutla kuran bir yükleyici ve birkaç **plugin** (Claude Code'a yeni yetenek ekleyen eklenti)
 
 Kurmadan önce:
 
 1. README'sini ve dosyaları oku. Başkasının kurallarını okumadan kurma.
-2. Mevcut `~/.claude/CLAUDE.md` ve komutlarının **yedeğini al.** Kurulum aynı adlı dosyaların üzerine yazar.
-3. Kuralları kendine göre düzenle. Kitin içinde sana ait olmayan tercihler olabilir.
+2. Gerekenlere bak: Git, Python, Node.js ve GitHub CLI kurulu olmalı. Güncel liste kit'in README'sindedir.
+3. Yükleyici, mevcut `CLAUDE.md` dosyanın üzerine sormadan yazmaz. Değiştirdiği komut ve dosyaları önce `~/.claude/kit-backups/` klasörüne yedekler.
+4. Plugin'ler de kurulur. Her plugin biraz bağlam, bazıları ek kullanım hakkı harcar. Hangilerinin kurulduğu README'de yazar.
+5. Kuralları kendine göre düzenle. Kitin içinde sana ait olmayan tercihler olabilir.
 
 Unutma: Bunlar yapay zekâ asistanına verilen talimatlardır, garanti değildir.
 
