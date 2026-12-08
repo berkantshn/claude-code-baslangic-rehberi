@@ -1,0 +1,16 @@
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+<link rel="preload" href="{{ '/assets/fonts/barlow-400-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/barlow-semi-condensed-600-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<script>
+  // Temayı sayfa çizilmeden önce seçer: önce ziyaretçinin kayıtlı tercihi,
+  // yoksa cihazının koyu/açık ayarı.
+  (function () {
+    var tema = null;
+    try { tema = localStorage.getItem('rehber-tema'); } catch (e) {}
+    if (tema !== 'acik' && tema !== 'koyu') {
+      tema = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'koyu' : 'acik';
+    }
+    if (tema === 'koyu') { jtd.setTheme('koyu'); }
+    document.documentElement.setAttribute('data-tema', tema);
+  })();
+</script>
