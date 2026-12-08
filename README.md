@@ -79,6 +79,8 @@ Rehber metni [Creative Commons Attribution 4.0 International (CC BY 4.0)](https:
 
 "Claude" ve "Claude Code" Anthropic'e, "GitHub" ise GitHub, Inc.'e aittir. Bu adlar yalnızca ürünleri tanımlamak için kullanılmıştır.
 
+Web sitesi [Just the Docs](https://github.com/just-the-docs/just-the-docs) temasını (MIT) ve [Barlow](https://github.com/jpt/barlow) yazı tipini (SIL OFL 1.1) kullanır.
+
 ---
 
 ## English summary
