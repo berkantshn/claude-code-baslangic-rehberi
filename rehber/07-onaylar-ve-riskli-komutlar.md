@@ -4,6 +4,8 @@ Claude Code bir işlem yapmadan önce izin isteyebilir. Ne zaman soracağını *
 
 ## İzin modları
 
+![Şema: Plan, Manual, Accept edits ve Auto modları soldan sağa, Claude'un sormadan yaptığı iş arttıkça sıralanır. Bypass modu ayrı ve kırmızıdır.](../assets/gorseller/izin-modlari.svg)
+
 | Mod | Durum çubuğunda | Sormadan yapabildikleri | Ne zaman |
 |---|---|---|---|
 | **Manual** (`default`) | `manual mode on` | Sadece okuma | Öğrenirken, hassas işlerde |

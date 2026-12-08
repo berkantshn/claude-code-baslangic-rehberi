@@ -10,6 +10,8 @@ Secret, dükkânının anahtarı gibidir. Ele geçiren kişi senin adına işlem
 
 ## .env: Secret'ların yeri
 
+![Şema: kod dosyaları commit ve push ile GitHub'a gider. .env dosyası .gitignore sayesinde GitHub'a gitmez, yalnızca bilgisayarında kalır.](../assets/gorseller/secret-yeri.svg)
+
 **.env**, secret'ların tutulduğu ve Git'e girmeyen özel dosyadır. Örnek:
 
 ```dotenv

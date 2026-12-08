@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Dört şema eklendi: Git akışı, izin modları, secret'ın yeri ve bir şey bozulunca izlenecek adımlar.
 - Koyu mod artık sayfalar arasında korunuyor. Sayfa altındaki tema yazısı kaldırıldı; tema ve yazı tipi bilgisi README'ye taşındı.
 - Site yeniden tasarlandı: koyu ve açık mod, yol haritalı ana sayfa, yeni yazı tipi ve kapak görselleriyle aynı renkler.
 - Üç ek sayfa eklendi: masaüstü uygulamasıyla başlamak, komutlar ve kısayollar, hazır istek örnekleri.
