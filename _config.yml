@@ -1,0 +1,114 @@
+# GitHub Pages site ayarları.
+# Site, bu repodaki Markdown dosyalarından GitHub tarafından otomatik üretilir;
+# içerik ayrıca bir yerde tutulmaz. Adres:
+# https://berkantshn.github.io/claude-code-baslangic-rehberi/
+
+title: Claude Code Türkçe Rehber
+tagline: Yazılımcı olmayanlar için başlangıç rehberi
+description: >-
+  Yazılımcı olmayanlar için sade ve pratik Türkçe Claude Code başlangıç rehberi:
+  kurulum, ilk proje, Git ve GitHub, güvenlik ve geri alma. Gayriresmî topluluk rehberi.
+lang: tr
+url: https://berkantshn.github.io
+baseurl: /claude-code-baslangic-rehberi
+
+# Tema: Just the Docs (sürüm sabitlenmiştir, kendiliğinden değişmez)
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Tema seçenekleri
+color_scheme: light
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: Başa dön
+aux_links:
+  GitHub'da aç: https://github.com/berkantshn/claude-code-baslangic-rehberi
+aux_links_new_tab: true
+gh_edit_link: true
+gh_edit_link_text: Bu sayfayı GitHub'da gör
+gh_edit_repository: https://github.com/berkantshn/claude-code-baslangic-rehberi
+gh_edit_branch: main
+gh_edit_view_mode: tree
+
+# Siteye girmeyecek dosyalar
+exclude:
+  - LICENSE
+  - CHANGELOG.md
+  - PROGRESS.md
+
+# Sayfa başlıkları, açıklamaları ve menü sırası.
+# Markdown dosyalarına ek satır yazmamak için burada tanımlanır.
+# Yeni bölüm eklersen buraya da bir kayıt ekle.
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+  - scope: { path: "README.md" }
+    values:
+      title: Claude Code Türkçe Rehber
+      permalink: /
+      nav_order: 0
+  - scope: { path: "rehber/01-claude-code-nedir.md" }
+    values:
+      title: 1. Claude Code nedir?
+      nav_order: 1
+      description: Claude Code nedir, nerede çalışır, ücretli mi, neler yapabilir ve sınırları neler? Yazılımcı olmayanlar için sade anlatım.
+  - scope: { path: "rehber/02-kurulum.md" }
+    values:
+      title: 2. Kurulum
+      nav_order: 2
+      description: "Claude Code kurulumu: Windows, macOS ve Linux için adım adım kurulum, ilk giriş ve sık görülen kurulum hataları."
+  - scope: { path: "rehber/03-ilk-proje.md" }
+    values:
+      title: 3. İlk proje
+      nav_order: 3
+      description: "Claude Code ile ilk proje: adım adım küçük bir tanıtım sitesi yapımı."
+  - scope: { path: "rehber/04-iyi-istek-yazmak.md" }
+    values:
+      title: 4. İyi istek yazmak
+      nav_order: 4
+      description: "Claude Code'a iyi istek (prompt) yazmak: işi doğru anlatmanın yolları ve örnekler."
+  - scope: { path: "rehber/05-git-ve-github.md" }
+    values:
+      title: 5. Git ve GitHub
+      nav_order: 5
+      description: "Yeni başlayanlar için Git ve GitHub: commit, branch, pull request ve merge, sade Türkçeyle."
+  - scope: { path: "rehber/06-guvenlik.md" }
+    values:
+      title: 6. Güvenlik
+      nav_order: 6
+      description: "Claude Code ile güvenli çalışma: .env dosyası, secret'lar, public ve private repo, sızıntı olursa yapılacaklar."
+  - scope: { path: "rehber/07-onaylar-ve-riskli-komutlar.md" }
+    values:
+      title: 7. Onaylar ve riskli komutlar
+      nav_order: 7
+      description: Claude Code izin modları, onay ekranları ve dikkat edilmesi gereken riskli komutlar.
+  - scope: { path: "rehber/08-claude-md.md" }
+    values:
+      title: 8. CLAUDE.md
+      nav_order: 8
+      description: CLAUDE.md nedir, nasıl yazılır? Claude Code için kalıcı talimatlar ve kendi komutlarını tanımlama.
+  - scope: { path: "rehber/09-oturum-devamliligi.md" }
+    values:
+      title: 9. Oturum devamlılığı
+      nav_order: 9
+      description: "Claude Code'da oturum devamlılığı: kaldığın yerden ve başka bilgisayarda devam etmek."
+  - scope: { path: "rehber/10-bir-sey-bozulunca.md" }
+    values:
+      title: 10. Bir şey bozulunca
+      nav_order: 10
+      description: "Claude Code bir şeyi bozarsa: durdurma, ne olduğunu anlama ve değişiklikleri geri alma."
+  - scope: { path: "rehber/11-sik-yapilan-hatalar.md" }
+    values:
+      title: 11. Sık yapılan hatalar
+      nav_order: 11
+      description: Claude Code'a yeni başlayanların sık yaptığı 20 hata ve çözümleri.
+  - scope: { path: "rehber/12-terimler-sozlugu.md" }
+    values:
+      title: 12. Terimler sözlüğü
+      nav_order: 12
+      description: "Claude Code, Git ve GitHub terimleri sözlüğü: rehberde geçen terimlerin sade açıklamaları."
