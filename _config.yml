@@ -12,6 +12,11 @@ lang: tr
 url: https://berkantshn.github.io
 baseurl: /claude-code-baslangic-rehberi
 
+# Google Search Console sahiplik doğrulaması. Gizli bilgi değildir:
+# her sayfanın kaynağında görünür. Silinirse doğrulama düşer.
+webmaster_verifications:
+  google: KAohVBHwGwhdb5sNRhhhVYet36iJy6ohtw-P3Cm8GQs
+
 # Tema: Just the Docs (sürüm sabitlenmiştir, kendiliğinden değişmez)
 remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
