@@ -1,0 +1,67 @@
+---
+layout: default
+---
+{%- comment -%}
+  Ana sayfa düzeni. Üst kısım (giriş, yol haritası, ekler) burada üretilir;
+  bölüm listesi _config.yml içindeki başlık ve açıklamalardan otomatik gelir.
+  README'nin "Beş temel kural" başlığından sonrası sayfanın devamına eklenir.
+{%- endcomment -%}
+{%- assign sayfalar = site.html_pages | where_exp: "p", "p.nav_order" | sort: "nav_order" -%}
+{%- assign oncelikli = "2,3,6,7" | split: "," -%}
+
+<section class="giris">
+  <div>
+    <h1>Claude Code Türkçe Rehber</h1>
+    <p class="giris-ozet">Yazılımcı değilsin ama gerçek bir proje yapmak istiyorsun. Bu rehber, kurulumdan yayına kadar olan yolu sade Türkçeyle anlatır. Terimlerden kaçmaz, her birini ilk geçtiği yerde açıklar.</p>
+    <div class="giris-dugmeler">
+      <a class="dugme dugme-ana" href="{{ '/rehber/01-claude-code-nedir.html' | relative_url }}">1. bölümden başla</a>
+      <a class="dugme" href="{{ '/rehber/masaustu-uygulamasi.html' | relative_url }}">Terminal kullanmadan başla</a>
+    </div>
+    <p class="giris-not">Gayriresmî bir topluluk rehberidir. Anthropic ile bağlantılı değildir. Projelerini bu yöntemle geliştiren bir elektrik mühendisi hazırladı.</p>
+  </div>
+
+  <figure class="ornek" aria-label="Örnek bir Claude Code konuşması">
+    <div class="ornek-ust" aria-hidden="true"><span></span><span></span><span></span><b>örnek konuşma</b></div>
+    <div class="ornek-govde">
+      <p class="sen">Küçük bir elektrik işletmesi için tek sayfalık tanıtım sitesi yap. Önce plan çıkar, dosyalara dokunma.</p>
+      <p class="claude">Plan hazır: 2 dosya (index.html, style.css), ek kütüphane yok. Vermediğin bilgileri uydurmayacağım.</p>
+      <p class="secenek">Nasıl ilerleyelim?<br>1. Yes, manually approve edits<br>2. No, keep planning</p>
+    </div>
+  </figure>
+</section>
+
+<h2 id="yol-haritasi">Yol haritası</h2>
+<p class="hat-aciklama">Bölümler sırayla okunmak için yazıldı. Acelen varsa önce dolu işaretli dört bölümü oku.</p>
+
+<ol class="hat">
+{%- for p in sayfalar -%}
+  {%- if p.nav_order >= 1 and p.nav_order <= 12 -%}
+  {%- assign no = p.nav_order | append: "" -%}
+  {%- assign onek = no | append: ". " -%}
+  <li{% if oncelikli contains no %} class="oncelik"{% endif %}>
+    <span class="hat-no" aria-hidden="true">{{ no }}</span>
+    <a class="hat-baslik" href="{{ p.url | relative_url }}">{{ p.title | remove_first: onek }}</a>
+    <p>{{ p.description }}</p>
+  </li>
+  {%- endif -%}
+{%- endfor -%}
+</ol>
+
+<h2 id="ekler">Ekler</h2>
+<ul class="ekler">
+{%- for p in sayfalar -%}
+  {%- if p.nav_order > 12 -%}
+  <li>
+    <a class="hat-baslik" href="{{ p.url | relative_url }}">{{ p.title }}</a>
+    <p>{{ p.description }}</p>
+  </li>
+  {%- endif -%}
+{%- endfor -%}
+</ul>
+
+{%- assign parcalar = content | split: '<h2 id="beş-temel-kural"' -%}
+{%- if parcalar.size > 1 %}
+<h2 id="beş-temel-kural"{{ parcalar[1] }}
+{%- else -%}
+{{ content }}
+{%- endif -%}

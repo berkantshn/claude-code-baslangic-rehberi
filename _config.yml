@@ -26,7 +26,7 @@ plugins:
   - jekyll-sitemap
 
 # Tema seçenekleri
-color_scheme: light
+color_scheme: acik # açık tema; koyu tema için bkz. _sass/color_schemes
 search_enabled: true
 heading_anchors: true
 back_to_top: true
@@ -55,6 +55,7 @@ defaults:
   - scope: { path: "README.md" }
     values:
       title: Claude Code Türkçe Rehber
+      layout: ana
       permalink: /
       nav_order: 0
   - scope: { path: "rehber/01-claude-code-nedir.md" }

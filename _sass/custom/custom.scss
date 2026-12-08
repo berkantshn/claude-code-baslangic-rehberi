@@ -1,0 +1,357 @@
+// Sitenin kendi stilleri. Renkler setup.scss ve color_schemes içindeki
+// değişkenlerden gelir; bu dosya açık ve koyu tema için ortaktır.
+
+@import "./custom/yazi-tipleri";
+
+// ---------- İmza: kapak görsellerindeki gibi soldaki kırmızı şerit ----------
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 6px;
+  background: $r-imza;
+  z-index: 300;
+}
+
+// ---------- Yazı ----------
+
+.main-content {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+
+  h1,
+  h2,
+  h3 {
+    font-family: $r-baslik-yazi;
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
+  // Tema başlık boyutlarını !important ile verdiği için burada da gerekli.
+  h1 {
+    font-size: clamp(2rem, 5vw, 2.5rem) !important;
+    line-height: 1.1;
+    margin-bottom: 1.25rem;
+  }
+
+  h2 {
+    font-size: clamp(1.45rem, 3.5vw, 1.7rem) !important;
+    margin-top: 2.75rem;
+  }
+
+  h3 {
+    font-size: 1.25rem !important;
+  }
+
+  p,
+  li {
+    max-width: 42rem;
+  }
+
+  blockquote {
+    border-left: 4px solid $r-imza;
+    margin-left: 0;
+    padding: 0.25rem 0 0.25rem 1rem;
+    color: inherit;
+  }
+
+  :not(pre) > code {
+    font-size: 0.9em;
+  }
+
+  // Kod kutuları: ince çerçeve, okunur boyut.
+  div.highlight {
+    border-color: $r-cizgi;
+  }
+
+  pre.highlight code {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+}
+
+.site-title {
+  font-family: $r-baslik-yazi;
+  font-weight: 600;
+  font-size: 1.35rem !important;
+  line-height: 1.15;
+}
+
+.nav-list .nav-list-item .nav-list-link {
+  font-size: 0.95rem;
+
+  &.active {
+    font-weight: 600;
+    background-image: none;
+    box-shadow: inset 4px 0 0 $r-imza;
+  }
+}
+
+.site-footer {
+  font-size: 0.8rem;
+}
+
+// ---------- Tema düğmesi ----------
+
+.tema-dugmesi {
+  flex-shrink: 0;
+  align-self: center;
+  margin: 0 0.75rem;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid $r-cizgi;
+  border-radius: 999px;
+  background: transparent;
+  color: $r-murekkep;
+  font: inherit;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  cursor: pointer;
+
+  &:hover {
+    border-color: $r-murekkep;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $r-vurgu;
+    outline-offset: 2px;
+  }
+}
+
+// ---------- Ana sayfa: giriş ----------
+
+.giris {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  margin: 0.5rem 0 3rem;
+
+  @media (min-width: 62rem) {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  }
+}
+
+.main-content .giris h1 {
+  font-size: clamp(2.25rem, 6vw, 3.4rem) !important;
+  margin: 0 0 1rem;
+}
+
+.giris-ozet {
+  font-size: 1.2rem;
+  line-height: 1.55;
+  max-width: 34rem;
+  margin: 0 0 1.5rem;
+}
+
+.giris-dugmeler {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.dugme {
+  display: inline-block;
+  padding: 0.7rem 1.15rem;
+  border: 2px solid $r-vurgu;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none !important;
+  background-image: none !important;
+  color: $r-vurgu;
+
+  &.dugme-ana {
+    background: $r-vurgu;
+    color: $r-vurgu-uzeri;
+  }
+
+  &:hover {
+    filter: brightness(1.08);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $r-murekkep;
+    outline-offset: 3px;
+  }
+}
+
+.giris-not {
+  font-size: 0.9rem;
+  color: $r-soluk;
+  max-width: 34rem;
+  margin: 0;
+}
+
+// Örnek konuşma: her iki temada da koyu bir terminal penceresi.
+.ornek {
+  margin: 0;
+  border-radius: 10px;
+  background: #0b1220;
+  color: #dbe4f0;
+  border: 1px solid #23304a;
+  overflow: hidden;
+  font-family: $mono-font-family;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+.ornek-ust {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 0.85rem;
+  border-bottom: 1px solid #23304a;
+  color: #94a3b8;
+  font-family: $body-font-family;
+  font-size: 0.8rem;
+
+  span {
+    width: 0.6rem;
+    height: 0.6rem;
+    border-radius: 50%;
+    background: #334155;
+  }
+
+  b {
+    font-weight: 400;
+    margin-left: 0.4rem;
+  }
+}
+
+.ornek-govde {
+  padding: 1rem 1.1rem 1.2rem;
+
+  p {
+    margin: 0 0 0.9rem;
+    max-width: none;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  .sen {
+    color: #ffffff;
+  }
+
+  .sen::before {
+    content: "> ";
+    color: $r-yesil;
+  }
+
+  .claude::before {
+    content: "● ";
+    color: $r-yesil;
+  }
+
+  .secenek {
+    color: #94a3b8;
+  }
+}
+
+// ---------- Ana sayfa: yol haritası (bölümler) ----------
+
+.hat-aciklama {
+  color: $r-soluk;
+  max-width: 40rem;
+}
+
+.main-content .hat {
+  list-style: none;
+  position: relative;
+  margin: 1.5rem 0 3rem;
+  padding: 0;
+  max-width: 44rem;
+
+  // Bölümleri birbirine bağlayan hat.
+  &::before {
+    content: "";
+    position: absolute;
+    left: calc(1.3rem - 1.5px);
+    top: 0.75rem;
+    bottom: 0.75rem;
+    width: 3px;
+    background: $r-cizgi;
+  }
+
+  > li {
+    position: relative;
+    margin: 0;
+    padding: 0.6rem 0 0.6rem 3.6rem;
+    max-width: none;
+  }
+
+  > li::before {
+    content: none;
+  }
+}
+
+.hat-no {
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+  width: 2.6rem;
+  height: 2.6rem;
+  display: grid;
+  place-items: center;
+  border: 2px solid $r-murekkep;
+  border-radius: 5px;
+  background: $r-zemin;
+  color: $r-murekkep;
+  font-family: $r-baslik-yazi;
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+
+.oncelik .hat-no {
+  background: $r-murekkep;
+  color: $r-zemin;
+}
+
+.hat-baslik {
+  font-family: $r-baslik-yazi;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+.main-content .hat p {
+  margin: 0.1rem 0 0;
+  color: $r-soluk;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+// ---------- Ana sayfa: ekler ----------
+
+.main-content .ekler {
+  list-style: none;
+  margin: 1rem 0 3rem;
+  padding: 0;
+  max-width: 44rem;
+  border-top: 1px solid $r-cizgi;
+
+  > li {
+    margin: 0;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid $r-cizgi;
+    max-width: none;
+  }
+
+  > li::before {
+    content: none;
+  }
+
+  p {
+    margin: 0.1rem 0 0;
+    color: $r-soluk;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dugme,
+  .tema-dugmesi {
+    transition: border-color 0.15s, filter 0.15s;
+  }
+}

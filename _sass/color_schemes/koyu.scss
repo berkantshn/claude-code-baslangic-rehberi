@@ -1,0 +1,24 @@
+// Koyu tema. Temanın "dark" şemasının üzerine kurulur.
+@import "./color_schemes/dark";
+
+$body-background-color: #0f172a;
+$sidebar-color: #0b1220;
+$body-heading-color: #f1f5f9;
+$body-text-color: #cbd5e1;
+$link-color: #7db4ff;
+$nav-child-link-color: #cbd5e1;
+$base-button-color: #131d33;
+$btn-primary-color: #2a6fdb;
+$code-background-color: #0b1220;
+$table-background-color: #131d33;
+$search-background-color: #131d33;
+$search-result-preview-color: #cbd5e1;
+$feedback-color: darken($sidebar-color, 3%);
+$border-color: #23304a;
+
+$r-zemin: #0f172a;
+$r-murekkep: #f1f5f9;
+$r-soluk: #94a3b8;
+$r-cizgi: #23304a;
+$r-vurgu: #7db4ff;
+$r-vurgu-uzeri: #0b1220;

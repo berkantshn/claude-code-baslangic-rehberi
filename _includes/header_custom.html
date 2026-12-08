@@ -1,0 +1,18 @@
+<button type="button" class="tema-dugmesi" id="tema-dugmesi">Koyu mod</button>
+<script>
+  (function () {
+    var dugme = document.getElementById('tema-dugmesi');
+    function yaz() {
+      var koyu = document.documentElement.getAttribute('data-tema') === 'koyu';
+      dugme.textContent = koyu ? 'Açık mod' : 'Koyu mod';
+    }
+    dugme.addEventListener('click', function () {
+      var yeni = document.documentElement.getAttribute('data-tema') === 'koyu' ? 'acik' : 'koyu';
+      jtd.setTheme(yeni);
+      document.documentElement.setAttribute('data-tema', yeni);
+      try { localStorage.setItem('rehber-tema', yeni); } catch (e) {}
+      yaz();
+    });
+    yaz();
+  })();
+</script>

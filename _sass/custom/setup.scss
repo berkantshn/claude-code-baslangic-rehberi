@@ -1,0 +1,19 @@
+// Sitenin kendi değişkenleri. Açık tema değerleri burada durur;
+// koyu tema bunları _sass/color_schemes/koyu.scss içinde değiştirir.
+
+$body-font-family: "Barlow", system-ui, -apple-system, "Segoe UI", roboto, sans-serif;
+$r-baslik-yazi: "Barlow Semi Condensed", "Barlow", system-ui, sans-serif;
+
+// İçerik alanı temanın varsayılanından biraz geniş.
+$content-width: 58rem;
+
+$r-zemin: #f7f8f5 !default; // sayfa zemini
+$r-murekkep: #101a26 !default; // başlık ve düğüm rengi
+$r-soluk: #5b6877 !default; // ikincil metin
+$r-cizgi: #d9ddd3 !default; // ince çizgiler
+$r-vurgu: #1a56c4 !default; // bağlantı ve ana düğme
+$r-vurgu-uzeri: #ffffff !default; // ana düğmenin yazı rengi
+
+// Kapak görselleriyle aynı kimlik: soldaki kırmızı şerit ve yeşil vurgu.
+$r-imza: #e30a17;
+$r-yesil: #4ade80;
