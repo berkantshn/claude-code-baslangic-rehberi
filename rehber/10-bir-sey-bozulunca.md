@@ -2,6 +2,8 @@
 
 Bozulması normaldir. Arıza ararken önce şalteri indirirsin, sonra ölçersin, en son tamir edersin. Burada da aynı sıra geçerlidir: **durdur, anla, sonra geri al.**
 
+![Şema: önce Esc ile durdur, sonra git status ve /diff ile anla, en son duruma göre geri al: /rewind, git restore, git revert veya PR'da Revert.](../assets/gorseller/bozulunca.svg)
+
 ## 1. Durdur
 
 Claude yanlış yöne gidiyorsa `Esc` tuşuna bas. O ana kadar yapılanlar korunur, sen de yön verirsin.

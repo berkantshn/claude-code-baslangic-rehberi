@@ -85,6 +85,8 @@ Bu komut hesabında **private** (gizli) bir repo oluşturur ve commit'lerini yü
 
 ## Günlük akış: Branch, PR, merge
 
+![Şema: main'den bir branch ayrılır, commit'ler atılır, pull request açılır ve değişiklik main'e merge edilir.](../assets/gorseller/git-akisi.svg)
+
 Her iş için ayrı branch açmak, çalışan sürümü korur. Bir hata olsa bile `main` etkilenmez.
 
 ```bash
