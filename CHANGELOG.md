@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-08
+
 - Oturum notları dosyası (PROGRESS.md) eklendi; siteye dahil değildir.
 - Ana sayfaya, rehberin yapay zekâ yardımıyla yazıldığı notu geri eklendi (yeni tasarımda düşmüştü).
 - Dört şema eklendi: Git akışı, izin modları, secret'ın yeri ve bir şey bozulunca izlenecek adımlar.

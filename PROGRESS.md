@@ -9,7 +9,7 @@
   - Site Google Search Console'da doğrulandı, site haritası gönderildi. Rehber `free-programming-books` listesine önerildi (PR #13763).
 - **Son Commit:** e05f85a Merge pull request #10 from berkantshn/fix/yapay-zeka-notu
 - **Aktif Branch:** main
-- **Sıradaki İlk İş (Next Action):** `[Unreleased]` altında biriken değişiklikler için `v1.1.0` etiketi atmayı değerlendir; Search Console'da hangi aramaların ziyaretçi getirdiğine bak.
+- **Sıradaki İlk İş (Next Action):** Search Console'da hangi aramaların ziyaretçi getirdiğine bak.
 - **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:**
   - Yeni sayfa eklenirse `_config.yml` içine başlık, açıklama ve menü sırası da eklenmeli; ana sayfadaki liste oradan üretilir.
   - Sayfa kodu tek satıra sıkıştırılır: `_includes` içindeki script'lere `//` ile başlayan açıklama yazma (koyu mod hatasının sebebi buydu).
