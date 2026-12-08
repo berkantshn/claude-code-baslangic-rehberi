@@ -34,13 +34,13 @@ Evet, kullanmak için uygun bir hesap gerekir. Resmî dokümana göre **ücretsi
 
 - Pro, Max, Ultra, Team veya Enterprise aboneliği
 - **Claude Console** hesabı (ön ödemeli kredi ile, kullandığın kadar öde)
-- Şirketler için Amazon Bedrock, Google Cloud veya Microsoft Foundry erişimi
+- Şirketler için Amazon Bedrock, Google Cloud (Agent Platform) veya Microsoft Foundry erişimi
 
 Fiyatlar ve planlar değişebildiği için burada rakam vermiyoruz. Güncel bilgi için: [claude.com/pricing](https://claude.com/pricing).
 
 Kullanım miktarın için oturum içinde `/usage` yazabilirsin. Maliyet hakkında ayrıntı: [Maliyet yönetimi](https://code.claude.com/docs/en/costs).
 
-Claude Code yalnızca [desteklenen ülkelerde](https://www.anthropic.com/supported-countries) kullanılabilir. Bu rehberin kontrol edildiği tarihte (2 Kasım 2026) Türkiye listededir.
+Claude Code yalnızca [desteklenen ülkelerde](https://www.anthropic.com/supported-countries) kullanılabilir. Bu rehberin kontrol edildiği tarihte (8 Aralık 2026) Türkiye listededir.
 
 ## Neler yapabilir?
 
@@ -73,7 +73,7 @@ Claude Code, işi yapmak için okuduğu içerikleri modele gönderir. Bu nedenle
 
 Resmî [veri kullanım sayfasına](https://code.claude.com/docs/en/data-usage) göre:
 
-- **Free, Pro, Max ve Ultra** hesaplarında verilerinin model eğitiminde kullanılıp kullanılmayacağı senin ayarına bağlıdır. Ayarı [gizlilik ayarları](https://claude.ai/settings/privacy) sayfasından görebilirsin.
+- **Free, Pro, Max ve Ultra** hesaplarında verilerinin model eğitiminde kullanılıp kullanılmayacağı senin ayarına bağlıdır. Ayarı [gizlilik ayarları](https://claude.ai/settings/data-privacy-controls) sayfasından görebilirsin.
 - **Team, Enterprise ve API** (programların bir servise bağlandığı kapı) gibi ticari kullanımlarda, müşteri kendi isteğiyle katılmadıkça kod ve istemler model eğitiminde kullanılmaz.
 
 Koşullar değişebilir, emin olmak için resmî sayfayı oku.

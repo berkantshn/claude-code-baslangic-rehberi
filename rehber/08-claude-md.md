@@ -60,7 +60,7 @@ Claude bu dosyayı **bağlam** (işi yaparken dikkate aldığı bilgi) olarak ok
 
 ## Dosyanın okunduğunu kontrol et
 
-- `/context` yaz ve listede **Memory files** altında dosyanı gör.
+- `/context all` yaz ve listede **Memory files** altında dosyanı gör. Yalnızca `/context` yazarsan bu liste kapalı gelebilir.
 - `/memory` ile dosyaları düzenleyebilirsin.
 - Oturum sırasında CLAUDE.md'yi değiştirdiysen, değişiklik `/clear`, `/compact` veya yeniden başlatma sonrası devreye girer.
 

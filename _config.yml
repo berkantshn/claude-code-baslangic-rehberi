@@ -112,3 +112,8 @@ defaults:
       title: 12. Terimler sözlüğü
       nav_order: 12
       description: "Claude Code, Git ve GitHub terimleri sözlüğü: rehberde geçen terimlerin sade açıklamaları."
+  - scope: { path: "rehber/sss.md" }
+    values:
+      title: Sık sorulan sorular
+      nav_order: 13
+      description: "Claude Code hakkında sık sorulan sorular: ücretsiz mi, Türkçe yazılır mı, terminal şart mı, Windows'ta çalışır mı, telefondan kullanılır mı?"
