@@ -4,6 +4,8 @@
 
 > **Bu, gayriresmî bir topluluk rehberidir. Anthropic ile bağlantılı değildir, Anthropic tarafından hazırlanmamış veya onaylanmamıştır.**
 
+Rehberi menüsü ve araması olan bir web sitesi olarak da okuyabilirsin: **[berkantshn.github.io/claude-code-baslangic-rehberi](https://berkantshn.github.io/claude-code-baslangic-rehberi/)**
+
 *English summary is [below](#english-summary).*
 
 Elektrikçi, küçük işletme sahibi veya öğrenci olabilirsin. Kod bilmiyor ama gerçek bir proje yapmak istiyorsan bu rehber senin için. Terimlerden kaçmıyoruz, ama her birini ilk geçtiği yerde açıklıyoruz.
@@ -64,7 +66,7 @@ Hata veya eskimiş bilgi görürsen issue aç. Mümkünse resmî kaynak bağlant
 
 ## Lisans
 
-Rehber metni [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) lisansı ile sunulur. Atıf: **FALCREB**.
+Rehber metni [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://github.com/berkantshn/claude-code-baslangic-rehberi/blob/main/LICENSE) lisansı ile sunulur. Atıf: **FALCREB**.
 
 "Claude" ve "Claude Code" Anthropic'e, "GitHub" ise GitHub, Inc.'e aittir. Bu adlar yalnızca ürünleri tanımlamak için kullanılmıştır.
 
@@ -78,7 +80,7 @@ It has 12 short chapters: what Claude Code is, installation, a first small websi
 
 Product facts were compared with the official documentation on 2 November 2026 and may have changed since then. AI can be wrong, so review before publishing and get expert help for production, security, legal or medical-critical work. It is a companion to the [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit).
 
-Licence: the guide text is licensed under [CC BY 4.0](LICENSE). Attribution: FALCREB.
+Licence: the guide text is licensed under [CC BY 4.0](https://github.com/berkantshn/claude-code-baslangic-rehberi/blob/main/LICENSE). Attribution: FALCREB.
 
 ## ⭐ Support this project
 
