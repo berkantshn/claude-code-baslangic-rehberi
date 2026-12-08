@@ -1,0 +1,10 @@
+# Değişiklik geçmişi
+
+## [Unreleased]
+
+## [1.0.0] - 2026-12-08
+
+- Rehber web sitesi olarak yayınlandı: menü, arama ve her bölüm için ayrı sayfa. Adres: https://berkantshn.github.io/claude-code-baslangic-rehberi/
+- Tüm bölümler resmî dokümanlarla yeniden karşılaştırıldı. Geri alma (`/rewind`), `git restore`, `/context all` ve bypass modu anlatımları düzeltildi.
+- Sık sorulan sorular sayfası eklendi.
+- İlk yayın (2 Kasım 2026): 12 bölümlük rehber.
