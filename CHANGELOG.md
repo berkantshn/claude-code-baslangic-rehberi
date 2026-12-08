@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Safe Vibe Coding Kit anlatımı kit'in güncel sürümüne göre yenilendi; sık sorulan sorulara ve güvenlik bölümüne eklendi.
+
 ## [1.0.0] - 2026-12-08
 
 - Rehber web sitesi olarak yayınlandı: menü, arama ve her bölüm için ayrı sayfa. Adres: https://berkantshn.github.io/claude-code-baslangic-rehberi/

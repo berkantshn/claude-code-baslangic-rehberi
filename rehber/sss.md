@@ -80,6 +80,12 @@ Kaynak: [Maliyet yönetimi](https://code.claude.com/docs/en/costs)
 
 Ayrıntı: [10. bölüm](10-bir-sey-bozulunca.md) ve [5. bölüm](05-git-ve-github.md)
 
+## Güvenlik kurallarını tek tek kendim mi yazacağım?
+
+Hayır. Bu rehberin yazarının hazırladığı [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit) hazır bir kural seti, `/yukle` ve `/devam` komutları ve commit öncesi secret taraması verir. Ücretsiz ve açık kaynaktır. Bu rehber kuralların nedenini anlatır, kit ise hazır halini kurar.
+
+Kurmadan önce ne yaptığını oku: [8. bölüm, "Hazır kural seti"](08-claude-md.md#hazır-kural-seti-safe-vibe-coding-kit)
+
 ## Güncellemeyi ben mi yapacağım?
 
 Normal kurulum arka planda kendini günceller, bir şey yapman gerekmez. Homebrew veya WinGet ile kurduysan zaman zaman elle güncellemen gerekir.
