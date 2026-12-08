@@ -34,7 +34,7 @@ Komut adları (`/help`, `/rewind` gibi) ve onay ekranlarındaki seçenekler İng
 
 Hayır. Claude masaüstü uygulamasındaki **Code** sekmesini kullanabilirsin. Resmî dokümana göre masaüstü uygulaması Claude Code'u içerir, ayrıca bir şey kurman gerekmez. Bunun dışında VS Code içinde veya tarayıcıda [claude.ai/code](https://claude.ai/code) üzerinden de çalışır.
 
-Ayrıntı: [2. bölüm, "Terminal istemiyorsan"](02-kurulum.md#terminal-istemiyorsan)
+Ayrıntı: [Masaüstü uygulamasıyla başlamak](masaustu-uygulamasi.md)
 
 ## Windows'ta çalışır mı? WSL gerekir mi?
 
@@ -98,6 +98,6 @@ Hayır. Bu, gayriresmî bir topluluk rehberidir. Anthropic ile bağlantılı de�
 
 ---
 
-[← Önceki: Terimler sözlüğü](12-terimler-sozlugu.md) · [İçindekiler](../README.md)
+[← Önceki: Hazır istek örnekleri](istek-ornekleri.md) · [İçindekiler](../README.md)
 
 **Made By FALCREB**

@@ -11,7 +11,7 @@ Komutlar değişebilir. Kurmadan önce buradaki komutu resmî sayfayla karşıla
 
 ## Terminal istemiyorsan
 
-[Masaüstü uygulamasını](https://code.claude.com/docs/en/desktop-quickstart) kurup **Code** sekmesini kullanabilirsin. Terminal gerekmez. Bu rehberdeki terminal komutları yerine ilgili arayüz düğmelerini kullanman gerekebilir.
+[Masaüstü uygulamasını](https://code.claude.com/docs/en/desktop-quickstart) kurup **Code** sekmesini kullanabilirsin. Terminal gerekmez. Bu rehberdeki terminal komutları yerine ilgili arayüz düğmelerini kullanman gerekebilir. Adım adım anlatım: [Masaüstü uygulamasıyla başlamak](masaustu-uygulamasi.md).
 
 ## Terminali açmak
 
