@@ -1,0 +1,32 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+search_exclude: true
+---
+{%- comment -%}
+  Yapay zekâ araçları için sitenin özeti (llms.txt önerisi: https://llmstxt.org).
+  Bölüm listesi ve açıklamalar _config.yml'den otomatik gelir; yeni sayfa
+  eklenince burası ayrıca düzenlenmez.
+{%- endcomment -%}
+{%- assign sayfalar = site.html_pages | where_exp: "p", "p.nav_order" | sort: "nav_order" -%}
+# {{ site.title }}
+
+> {{ site.description | strip }}
+
+Bu rehber Türkçedir ve yazılımcı olmayanlar için yazılmıştır. Gayriresmî bir topluluk rehberidir; Anthropic ile bağlantılı değildir. Ürün bilgileri resmî dokümanla karşılaştırılmıştır. Bir bilgi resmî dokümanla çelişirse resmî doküman esastır: https://code.claude.com/docs/en/overview
+
+Hazırlayan: {{ site.author.name }} ({{ site.author.url }}). Metin CC BY 4.0 lisanslıdır.
+
+## Bölümler
+{% for p in sayfalar %}{% if p.nav_order >= 1 and p.nav_order <= 12 %}
+- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}{% endif %}{% endfor %}
+
+## Ekler
+{% for p in sayfalar %}{% if p.nav_order > 12 %}
+- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}{% endif %}{% endfor %}
+
+## İlgili
+
+- [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit): Bu rehberde anlatılan güvenlik kurallarını ve /yukle, /devam komutlarını hazır olarak kuran ücretsiz kural seti.
+- [Rehberin kaynağı (GitHub)](https://github.com/berkantshn/claude-code-baslangic-rehberi)

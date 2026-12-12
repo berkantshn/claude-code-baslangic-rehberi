@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Link paylaşılınca görünen kapak görseli eklendi; sayfaların altına yazar ve son güncelleme tarihi yazıldı. Tarihler `araclar/tarihleri-guncelle.py` ile git geçmişinden alınır: bir sayfa değişince commit'ten önce bu script çalıştırılır.
+- Arama motorları ve yapay zekâ araçları için yapılandırılmış veri zenginleştirildi (rehber sayfaları "teknik makale", sık sorulan sorular "soru-cevap" olarak işaretlendi) ve sitenin özeti `llms.txt` olarak eklendi.
+
 ## [1.1.0] - 2026-12-08
 
 - Oturum notları dosyası (PROGRESS.md) eklendi; siteye dahil değildir.

@@ -1,3 +1,13 @@
+{%- comment -%}
+  Her sayfanın altındaki yazı. Yazar ve son güncelleme tarihi hem okur hem
+  de arama motorları ve yapay zekâ araçları için güven bilgisidir. Tarih
+  _config.yml'deki last_modified_at değerinden gelir; o değeri
+  araclar/tarihleri-guncelle.py yazar.
+{%- endcomment -%}
+<p class="text-small text-grey-dk-100 mb-0">
+  Hazırlayan: <a href="https://github.com/berkantshn">FALCREB</a>, projelerini Claude Code ile geliştiren bir elektrik mühendisi.
+  {%- if page.last_modified_at %} Son güncelleme: <time datetime="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{{ page.last_modified_at | date: "%d.%m.%Y" }}</time>.{% endif %}
+</p>
 <p class="text-small text-grey-dk-100 mb-0">
   Gayriresmî topluluk rehberidir; Anthropic ile bağlantılı değildir.
   Metin <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a> lisansıyla sunulur. Atıf: FALCREB.

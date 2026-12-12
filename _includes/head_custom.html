@@ -20,3 +20,23 @@
     document.documentElement.setAttribute('data-tema', tema);
   })();
 </script>
+{%- comment -%}
+  Sık sorulan sorular sayfası için soru-cevap verisi (FAQPage). Arama
+  motorları ve yapay zekâ araçları soruları ve cevapları buradan okur.
+  Veri, sayfanın kendi içeriğinden üretilir: her "##" başlığı bir soru,
+  altındaki metin cevaptır; "---" çizgisinden sonrası (sayfa bağlantıları)
+  alınmaz. Bu yüzden SSS'ye soru eklemek veya silmek için yalnızca
+  rehber/sss.md düzenlenir, burası değil.
+{%- endcomment -%}
+{%- if page.path == "rehber/sss.md" -%}
+{%- assign sss_govde = content | split: "<hr" | first -%}
+{%- assign sss_parcalar = sss_govde | split: "<h2" -%}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"tr","url":{{ page.url | absolute_url | jsonify }},"mainEntity":[
+{%- for sss_parca in sss_parcalar offset: 1 -%}
+{%- assign sss_ikili = sss_parca | split: "</h2>" -%}
+{%- assign sss_soru = sss_ikili[0] | prepend: "<h2" | strip_html | normalize_whitespace | strip -%}
+{%- assign sss_cevap = sss_ikili[1] | strip_html | normalize_whitespace | strip -%}
+{"@type":"Question","name":{{ sss_soru | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ sss_cevap | jsonify }}}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]}</script>
+{%- endif -%}
