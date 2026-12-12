@@ -51,6 +51,7 @@ exclude:
   - LICENSE
   - CHANGELOG.md
   - PROGRESS.md
+  - CLAUDE.md
   - araclar/
 
 # Sayfa başlıkları, açıklamaları ve menü sırası.
