@@ -12,6 +12,12 @@ lang: tr
 url: https://berkantshn.github.io
 baseurl: /claude-code-baslangic-rehberi
 
+# Yazar bilgisi: arama motorları ve yapay zekâ araçları için sayfa
+# kaynağındaki yapılandırılmış veriye (JSON-LD) ve "author" etiketine yazılır.
+author:
+  name: FALCREB
+  url: https://github.com/berkantshn
+
 # Google Search Console sahiplik doğrulaması. Gizli bilgi değildir:
 # her sayfanın kaynağında görünür. Silinirse doğrulama düşer.
 webmaster_verifications:
@@ -45,96 +51,147 @@ exclude:
   - LICENSE
   - CHANGELOG.md
   - PROGRESS.md
+  - araclar/
 
 # Sayfa başlıkları, açıklamaları ve menü sırası.
 # Markdown dosyalarına ek satır yazmamak için burada tanımlanır.
 # Yeni bölüm eklersen buraya da bir kayıt ekle.
+#
+# date ve last_modified_at satırlarını elle yazma: bir sayfa değiştiğinde
+# commit'ten önce "python araclar/tarihleri-guncelle.py" çalıştır, tarihleri
+# git geçmişinden okuyup buraya yazar. Bu tarihler sayfa altındaki
+# "Son güncelleme" yazısında ve arama motorlarına giden bilgide kullanılır.
 defaults:
   - scope: { path: "" }
-    values: { layout: default }
+    values:
+      layout: default
+      # Link WhatsApp, X, LinkedIn gibi yerlerde paylaşılınca görünen görsel.
+      image:
+        path: /assets/gorseller/paylasim.png
+        width: 1280
+        height: 640
+        alt: "Claude Code Türkçe Rehber: yazılımcı olmayanlar için sade başlangıç rehberi"
+  # Rehber sayfaları arama motorlarına "teknik makale" olarak tanıtılır.
+  - scope: { path: "rehber" }
+    values:
+      seo:
+        type: TechArticle
   - scope: { path: "README.md" }
     values:
       title: Claude Code Türkçe Rehber
       layout: ana
       permalink: /
       nav_order: 0
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/01-claude-code-nedir.md" }
     values:
       title: 1. Claude Code nedir?
       nav_order: 1
       description: Claude Code nedir, nerede çalışır, ücretli mi, neler yapabilir ve sınırları neler? Yazılımcı olmayanlar için sade anlatım.
+      date: "2026-11-02"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/02-kurulum.md" }
     values:
       title: 2. Kurulum
       nav_order: 2
       description: "Claude Code kurulumu: Windows, macOS ve Linux için adım adım kurulum, ilk giriş ve sık görülen kurulum hataları."
+      date: "2026-11-02"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/03-ilk-proje.md" }
     values:
       title: 3. İlk proje
       nav_order: 3
       description: "Claude Code ile ilk proje: adım adım küçük bir tanıtım sitesi yapımı."
+      date: "2026-11-02"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/04-iyi-istek-yazmak.md" }
     values:
       title: 4. İyi istek yazmak
       nav_order: 4
       description: "Claude Code'a iyi istek (prompt) yazmak: işi doğru anlatmanın yolları ve örnekler."
+      date: "2026-11-02"
+      last_modified_at: "2026-11-02"
   - scope: { path: "rehber/05-git-ve-github.md" }
     values:
       title: 5. Git ve GitHub
       nav_order: 5
       description: "Yeni başlayanlar için Git ve GitHub: commit, branch, pull request ve merge, sade Türkçeyle."
+      date: "2026-11-02"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/06-guvenlik.md" }
     values:
       title: 6. Güvenlik
       nav_order: 6
       description: "Claude Code ile güvenli çalışma: .env dosyası, secret'lar, public ve private repo, sızıntı olursa yapılacaklar."
+      date: "2026-11-02"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/07-onaylar-ve-riskli-komutlar.md" }
     values:
       title: 7. Onaylar ve riskli komutlar
       nav_order: 7
       description: Claude Code izin modları, onay ekranları ve dikkat edilmesi gereken riskli komutlar.
+      date: "2026-11-02"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/08-claude-md.md" }
     values:
       title: 8. CLAUDE.md
       nav_order: 8
       description: CLAUDE.md nedir, nasıl yazılır? Claude Code için kalıcı talimatlar ve kendi komutlarını tanımlama.
+      date: "2026-11-02"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/09-oturum-devamliligi.md" }
     values:
       title: 9. Oturum devamlılığı
       nav_order: 9
       description: "Claude Code'da oturum devamlılığı: kaldığın yerden ve başka bilgisayarda devam etmek."
+      date: "2026-11-02"
+      last_modified_at: "2026-11-02"
   - scope: { path: "rehber/10-bir-sey-bozulunca.md" }
     values:
       title: 10. Bir şey bozulunca
       nav_order: 10
       description: "Claude Code bir şeyi bozarsa: durdurma, ne olduğunu anlama ve değişiklikleri geri alma."
+      date: "2026-11-02"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/11-sik-yapilan-hatalar.md" }
     values:
       title: 11. Sık yapılan hatalar
       nav_order: 11
       description: Claude Code'a yeni başlayanların sık yaptığı 20 hata ve çözümleri.
+      date: "2026-11-02"
+      last_modified_at: "2026-11-02"
   - scope: { path: "rehber/12-terimler-sozlugu.md" }
     values:
       title: 12. Terimler sözlüğü
       nav_order: 12
       description: "Claude Code, Git ve GitHub terimleri sözlüğü: rehberde geçen terimlerin sade açıklamaları."
+      date: "2026-11-02"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/masaustu-uygulamasi.md" }
     values:
       title: Masaüstü uygulamasıyla başlamak
       nav_order: 13
       description: "Terminal kullanmadan Claude Code: Claude masaüstü uygulamasının Code sekmesiyle kurulum ve ilk oturum, adım adım."
+      date: "2026-12-08"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/komutlar-ve-kisayollar.md" }
     values:
       title: Komutlar ve kısayollar
       nav_order: 14
       description: "Claude Code komutları ve klavye kısayolları: Türkçe açıklamalı tek sayfalık kopya kâğıdı, en çok kullanılan Git komutlarıyla."
+      date: "2026-12-08"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/istek-ornekleri.md" }
     values:
       title: Hazır istek örnekleri
       nav_order: 15
       description: "Claude Code için kopyalanabilir Türkçe istek (prompt) örnekleri: plan isteme, hata düzeltme, Git, güvenlik kontrolü ve geri alma."
+      date: "2026-12-08"
+      last_modified_at: "2026-12-08"
   - scope: { path: "rehber/sss.md" }
     values:
       title: Sık sorulan sorular
       nav_order: 16
       description: "Claude Code hakkında sık sorulan sorular: ücretsiz mi, Türkçe yazılır mı, terminal şart mı, Windows'ta çalışır mı, telefondan kullanılır mı?"
+      date: "2026-12-08"
+      last_modified_at: "2026-12-08"
