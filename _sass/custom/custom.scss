@@ -104,6 +104,13 @@ body::before {
   font-size: 0.8rem;
 }
 
+// Sayfa altındaki yazılar (yıldız daveti, yazar, lisans). Temanın gri
+// sınıfı koyu modda değişmediği için okunmuyordu; $r-soluk iki temada da
+// zemine göre yeterli kontrastı verir.
+.sayfa-alti {
+  color: $r-soluk;
+}
+
 // ---------- Tema düğmesi ----------
 
 .tema-dugmesi {
