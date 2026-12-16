@@ -38,7 +38,7 @@ heading_anchors: true
 back_to_top: true
 back_to_top_text: Başa dön
 aux_links:
-  GitHub'da aç: https://github.com/berkantshn/claude-code-baslangic-rehberi
+  "⭐ GitHub'da yıldız ver": https://github.com/berkantshn/claude-code-baslangic-rehberi
 aux_links_new_tab: true
 gh_edit_link: true
 gh_edit_link_text: Bu sayfayı GitHub'da gör
